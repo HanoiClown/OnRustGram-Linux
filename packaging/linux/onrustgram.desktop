@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OnRustGram
+GenericName=Telegram Desktop Client
+Comment=Pure-Rust Telegram / AyuGram Desktop Client with Ghost Mode & Anti-Delete
+Exec=onrustgram %u
+Icon=onrustgram
+Terminal=false
+Categories=Network;InstantMessaging;Chat;
+Keywords=telegram;messenger;chat;rust;ayugram;
+StartupWMClass=OnRustGram
+MimeType=x-scheme-handler/tg;
+StartupNotify=true
