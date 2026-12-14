@@ -19,7 +19,8 @@ jobs:
 
       - name: Install Linux GUI & GTK system libraries
         run: |
-          sudo apt-get update
+          sudo rm -f /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/azure*.list || true
+          sudo apt-get update || true
           sudo apt-get install -y --no-install-recommends \
             pkg-config \
             libssl-dev \
