@@ -1,4 +1,4 @@
-# OnRustGram for Linux (`v1.2.0`)
+# OnRustGram for Linux (`v1.2.1`)
 
 Dedicated **Linux** edition of **OnRustGram** — a clean-room, pure-Rust desktop Telegram client with an authentic Telegram / AyuGram Desktop Night Mode UI (`#17212B` / `#0E1621`), direct MTProto (`grammers-client`), ACID local archiving (`redb 5`), Ghost Mode, Anti-Delete Media Vault, Visual Word-Diff Edit History, Multi-Account Switching, SOCKS5 Proxy, Streamer Mode, Local Passcode Encryption (`ChaCha20-Poly1305`), native **Wayland & X11** support, GTK/AppIndicator System Tray, FreeDesktop notifications, and `~/.config/autostart` support.
 
@@ -9,7 +9,7 @@ Licensed under the **GNU General Public License v3.0** — see [LICENSE](LICENSE
 ### Option 1: Debian / Ubuntu / Linux Mint / Pop!_OS (`.deb`)
 Download the latest `.deb` from **[GitHub Releases](https://github.com/HanoiClown/OnRustGram-Linux/releases/latest)** and install:
 ```bash
-sudo apt install ./OnRustGram-1.2.0-linux-amd64.deb
+sudo apt install ./OnRustGram-1.2.1-linux-amd64.deb
 onrustgram
 ```
 
@@ -24,7 +24,7 @@ curl -fsSL https://raw.githubusercontent.com/HanoiClown/OnRustGram-Linux/main/pa
 ```
 
 ### Option 3: Portable `.tar.gz`
-Download `OnRustGram-1.2.0-linux-x86_64.tar.gz` from **[Releases](https://github.com/HanoiClown/OnRustGram-Linux/releases/latest)**, extract, and run `./onrustgram`.
+Download `OnRustGram-1.2.1-linux-x86_64.tar.gz` from **[Releases](https://github.com/HanoiClown/OnRustGram-Linux/releases/latest)**, extract, and run `./onrustgram`.
 
 ### Runtime System Libraries (Non-Debian Distros)
 - **Arch / Manjaro**: `sudo pacman -S gtk3 libayatana-appindicator xdotool`
@@ -51,7 +51,7 @@ cargo build --release
 ./target/release/OnRustGram
 
 # Build a .deb package locally
-./packaging/linux/build-deb.sh 1.2.0 amd64
+./packaging/linux/build-deb.sh 1.2.1 amd64
 ```
 
 ## License
